@@ -1,0 +1,1210 @@
+{
+    "total_docs": 3,
+    "doc_word_counts": {
+        "biology.txt": 62,
+        "history.txt": 49,
+        "python_basics.txt": 80
+    },
+    "index": {
+        "photosynthesis": {
+            "biology.txt": {
+                "lines": [
+                    1,
+                    2,
+                    3
+                ],
+                "count": 3
+            }
+        },
+        "is": {
+            "biology.txt": {
+                "lines": [
+                    1,
+                    3,
+                    4
+                ],
+                "count": 3
+            },
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            },
+            "python_basics.txt": {
+                "lines": [
+                    1,
+                    2
+                ],
+                "count": 2
+            }
+        },
+        "the": {
+            "biology.txt": {
+                "lines": [
+                    1,
+                    3,
+                    4
+                ],
+                "count": 4
+            },
+            "history.txt": {
+                "lines": [
+                    1,
+                    2,
+                    3
+                ],
+                "count": 4
+            }
+        },
+        "process": {
+            "biology.txt": {
+                "lines": [
+                    1,
+                    4
+                ],
+                "count": 2
+            }
+        },
+        "used": {
+            "biology.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "by": {
+            "biology.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            },
+            "python_basics.txt": {
+                "lines": [
+                    2,
+                    5
+                ],
+                "count": 2
+            }
+        },
+        "plants": {
+            "biology.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "algae": {
+            "biology.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "and": {
+            "biology.txt": {
+                "lines": [
+                    1,
+                    2
+                ],
+                "count": 3
+            },
+            "history.txt": {
+                "lines": [
+                    2,
+                    3
+                ],
+                "count": 4
+            },
+            "python_basics.txt": {
+                "lines": [
+                    1,
+                    3,
+                    5
+                ],
+                "count": 3
+            }
+        },
+        "certain": {
+            "biology.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "bacteria": {
+            "biology.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "to": {
+            "biology.txt": {
+                "lines": [
+                    1,
+                    4
+                ],
+                "count": 2
+            },
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "convert": {
+            "biology.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "light": {
+            "biology.txt": {
+                "lines": [
+                    1,
+                    3
+                ],
+                "count": 2
+            }
+        },
+        "energy": {
+            "biology.txt": {
+                "lines": [
+                    1,
+                    3,
+                    4
+                ],
+                "count": 4
+            }
+        },
+        "into": {
+            "biology.txt": {
+                "lines": [
+                    1,
+                    2
+                ],
+                "count": 2
+            }
+        },
+        "chemical": {
+            "biology.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "during": {
+            "biology.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "carbon": {
+            "biology.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "dioxide": {
+            "biology.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "water": {
+            "biology.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "are": {
+            "biology.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "converted": {
+            "biology.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "glucose": {
+            "biology.txt": {
+                "lines": [
+                    2,
+                    4
+                ],
+                "count": 2
+            }
+        },
+        "oxygen": {
+            "biology.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "using": {
+            "biology.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            },
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "sunlight": {
+            "biology.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "chlorophyll": {
+            "biology.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "green": {
+            "biology.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "pigment": {
+            "biology.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "found": {
+            "biology.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "in": {
+            "biology.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            },
+            "history.txt": {
+                "lines": [
+                    1,
+                    2
+                ],
+                "count": 2
+            },
+            "python_basics.txt": {
+                "lines": [
+                    3,
+                    4,
+                    5
+                ],
+                "count": 3
+            }
+        },
+        "chloroplasts": {
+            "biology.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "that": {
+            "biology.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "absorbs": {
+            "biology.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "for": {
+            "biology.txt": {
+                "lines": [
+                    3,
+                    4
+                ],
+                "count": 2
+            },
+            "python_basics.txt": {
+                "lines": [
+                    1,
+                    2,
+                    4
+                ],
+                "count": 4
+            }
+        },
+        "cellular": {
+            "biology.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "respiration": {
+            "biology.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "opposite": {
+            "biology.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "breaking": {
+            "biology.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "down": {
+            "biology.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "release": {
+            "biology.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "atp": {
+            "biology.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "cell": {
+            "biology.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "industrial": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "revolution": {
+            "history.txt": {
+                "lines": [
+                    1,
+                    3
+                ],
+                "count": 2
+            }
+        },
+        "marked": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "a": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            },
+            "python_basics.txt": {
+                "lines": [
+                    2,
+                    4
+                ],
+                "count": 3
+            }
+        },
+        "major": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "turning": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "point": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "history": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "transitioning": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "manufacturing": {
+            "history.txt": {
+                "lines": [
+                    1,
+                    2
+                ],
+                "count": 2
+            }
+        },
+        "from": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "hand": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "production": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "machines": {
+            "history.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "steam": {
+            "history.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "power": {
+            "history.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "mechanized": {
+            "history.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "textile": {
+            "history.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "drove": {
+            "history.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "rapid": {
+            "history.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "urbanization": {
+            "history.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "18th": {
+            "history.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "19th": {
+            "history.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "centuries": {
+            "history.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "later": {
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "digital": {
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "introduced": {
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "computers": {
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "algorithms": {
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "internet": {
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "transforming": {
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "how": {
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "information": {
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "stored": {
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "searched": {
+            "history.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "python": {
+            "python_basics.txt": {
+                "lines": [
+                    1,
+                    3,
+                    4,
+                    5
+                ],
+                "count": 4
+            }
+        },
+        "an": {
+            "python_basics.txt": {
+                "lines": [
+                    1,
+                    2,
+                    4
+                ],
+                "count": 3
+            }
+        },
+        "interpreted": {
+            "python_basics.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "high": {
+            "python_basics.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "level": {
+            "python_basics.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "programming": {
+            "python_basics.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "language": {
+            "python_basics.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "known": {
+            "python_basics.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "its": {
+            "python_basics.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "clean": {
+            "python_basics.txt": {
+                "lines": [
+                    1,
+                    5
+                ],
+                "count": 2
+            }
+        },
+        "syntax": {
+            "python_basics.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "readability": {
+            "python_basics.txt": {
+                "lines": [
+                    1
+                ],
+                "count": 1
+            }
+        },
+        "algorithm": {
+            "python_basics.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "step": {
+            "python_basics.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 2
+            }
+        },
+        "procedure": {
+            "python_basics.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "or": {
+            "python_basics.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "formula": {
+            "python_basics.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "solving": {
+            "python_basics.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "problem": {
+            "python_basics.txt": {
+                "lines": [
+                    2
+                ],
+                "count": 1
+            }
+        },
+        "common": {
+            "python_basics.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "data": {
+            "python_basics.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "structures": {
+            "python_basics.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "include": {
+            "python_basics.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "lists": {
+            "python_basics.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "dictionaries": {
+            "python_basics.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "sets": {
+            "python_basics.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "tuples": {
+            "python_basics.txt": {
+                "lines": [
+                    3
+                ],
+                "count": 1
+            }
+        },
+        "dictionary": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "allows": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "o": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "1": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "average": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "time": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "complexity": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "keyword": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "lookups": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "which": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "makes": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "it": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "ideal": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "building": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "inverted": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "index": {
+            "python_basics.txt": {
+                "lines": [
+                    4
+                ],
+                "count": 1
+            }
+        },
+        "regex": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        },
+        "regular": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        },
+        "expressions": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        },
+        "s": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        },
+        "re": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        },
+        "module": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        },
+        "helps": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        },
+        "text": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        },
+        "removing": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        },
+        "punctuation": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        },
+        "normalizing": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        },
+        "case": {
+            "python_basics.txt": {
+                "lines": [
+                    5
+                ],
+                "count": 1
+            }
+        }
+    },
+    "file_contents": {
+        "biology.txt": [
+            "Photosynthesis is the process used by plants, algae, and certain bacteria to convert light energy into chemical energy.\n",
+            "During photosynthesis, carbon dioxide and water are converted into glucose and oxygen using sunlight.\n",
+            "Chlorophyll is the green pigment found in chloroplasts that absorbs light energy for photosynthesis.\n",
+            "Cellular respiration is the opposite process, breaking down glucose to release energy (ATP) for the cell.\n"
+        ],
+        "history.txt": [
+            "The Industrial Revolution marked a major turning point in history, transitioning manufacturing from hand production to machines.\n",
+            "Steam power and mechanized textile manufacturing drove rapid urbanization in the 18th and 19th centuries.\n",
+            "Later, the Digital Revolution introduced computers, algorithms, and the internet, transforming how information is stored and searched.\n"
+        ],
+        "python_basics.txt": [
+            "Python is an interpreted, high-level programming language known for its clean syntax and readability.\n",
+            "An algorithm is a step-by-step procedure or formula for solving a problem.\n",
+            "Common data structures in Python include lists, dictionaries, sets, and tuples.\n",
+            "Using a dictionary in Python allows O(1) average time complexity for keyword lookups, which makes it ideal for building an inverted index.\n",
+            "Regex (Regular Expressions) in Python's re module helps clean text by removing punctuation and normalizing case.\n"
+        ]
+    }
+}

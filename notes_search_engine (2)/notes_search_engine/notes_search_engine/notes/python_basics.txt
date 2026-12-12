@@ -1,0 +1,5 @@
+Python is an interpreted, high-level programming language known for its clean syntax and readability.
+An algorithm is a step-by-step procedure or formula for solving a problem.
+Common data structures in Python include lists, dictionaries, sets, and tuples.
+Using a dictionary in Python allows O(1) average time complexity for keyword lookups, which makes it ideal for building an inverted index.
+Regex (Regular Expressions) in Python's re module helps clean text by removing punctuation and normalizing case.
